@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit the original source."
+title: "EU TARIC Tariff Measures - 162k duties by HS code"
+type: dataset
+authors:
+  - family-names: "Bousquet"
+    given-names: "Henri"
+abstract: "Search 162,582 EU TARIC customs measures (duties, preferences, quotas, anti-dumping, controls) by HS code, origin country and measure type. Embedded official data, pay per record."
+url: "https://apify.com/phonic_lily/eu-taric-tariff-measures"
+repository-code: "https://github.com/adminglobalcostdata/eu-taric-tariff-measures"
+date-released: 2026-11-27
+keywords:
+  - open-data
+  - dataset
+  - json
+  - jsonl
+  - apify
+  - apify-actor
+  - data-api
+  - taric

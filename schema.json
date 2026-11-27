@@ -1,0 +1,74 @@
+{
+ "columns": [
+  {
+   "name": "taric_code",
+   "type": "string",
+   "description": "10-digit TARIC goods code."
+  },
+  {
+   "name": "hs2",
+   "type": "string",
+   "description": "HS chapter (first 2 digits), derived from the code."
+  },
+  {
+   "name": "hs4",
+   "type": "string",
+   "description": "HS heading (first 4 digits), derived from the code."
+  },
+  {
+   "name": "hs6",
+   "type": "string",
+   "description": "HS subheading (6 digits), derived."
+  },
+  {
+   "name": "direction",
+   "type": "string",
+   "description": "import or export."
+  },
+  {
+   "name": "origin",
+   "type": "string",
+   "description": "Origin country or group."
+  },
+  {
+   "name": "origin_code",
+   "type": "string",
+   "description": "ISO2 or TARIC geographical code."
+  },
+  {
+   "name": "measure_type",
+   "type": "string",
+   "description": "Measure type."
+  },
+  {
+   "name": "legal_base",
+   "type": "string",
+   "description": "Legal base."
+  },
+  {
+   "name": "duty",
+   "type": "string",
+   "description": "Duty as published (text, may be conditional)."
+  },
+  {
+   "name": "start_date",
+   "type": "string",
+   "description": "Start date as published (DD-MM-YYYY)."
+  },
+  {
+   "name": "end_date",
+   "type": "string",
+   "description": "End date as published; null = open-ended."
+  },
+  {
+   "name": "start_date_iso",
+   "type": "string",
+   "description": "Start date ISO, derived."
+  },
+  {
+   "name": "end_date_iso",
+   "type": "string",
+   "description": "End date ISO, derived; null = open-ended."
+  }
+ ]
+}
